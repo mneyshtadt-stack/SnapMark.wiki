@@ -1,4 +1,8 @@
-Everything SnapMark can do, and exactly where to find it. Use your browser's find (**Ctrl+F**) to search this page for a word, such as *background*, *text*, *blur* or *border*.
+Everything SnapMark can do, and exactly where to find it.
+
+### 🔍 [Search the features →](https://mneyshtadt-stack.github.io/SnapMark/find.html)
+
+Type what you want to do, such as *background*, *text*, *blur* or *border*, and see where to click. In SnapForge, the **Find a feature** field at the top of the window does the same (Ctrl+F).
 
 **How to read the paths:** "›" means "then click". **Tool rail** is the column of tools on the left of SnapForge. **Tool tab** and **Image tab** are the two tabs at the top of SnapForge's right panel. **Tray menu** is the menu you get by right-clicking the SnapMark icon by the clock.
 
@@ -151,6 +155,7 @@ Details: [[SnapForge Image tab buttons|SnapForge-Image-tab-buttons]]
 | Fit the picture to the window | Zoom bar › **Fit** | Ctrl+0 |
 | Actual size (100%) | Zoom bar › the % button › **100%** | Ctrl+1 |
 | Hide the recent captures strip | Zoom bar › **Recent captures** button | |
+| Search for a feature inside SnapForge | Top bar › **Find a feature…** field | Ctrl+F |
 | Get help for the tool I'm using | Top bar › **?** | F1 |
 
 ## Save, copy and share
@@ -213,4 +218,4 @@ Details: [[Settings window buttons|Settings-window-buttons]]
 
 Can't find something? It may not exist yet: the [feature reference](https://github.com/mneyshtadt-stack/SnapMark/blob/main/docs/SnapMark_Feature_Reference.txt) lists what is available, partly available and planned. Or [suggest it](https://github.com/mneyshtadt-stack/SnapMark/issues/new?labels=enhancement).
 
-_Written for SnapMark 2.15.4._
+_Written for SnapMark 2.15.5._

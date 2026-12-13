@@ -37,6 +37,7 @@
 
 | Key | Action |
 |---|---|
+| Ctrl+F | Find a feature (search field at the top) |
 | F1 | Help for the current tool (opens this wiki) |
 | Ctrl+N | New blank picture |
 | Ctrl+O | Open a picture |

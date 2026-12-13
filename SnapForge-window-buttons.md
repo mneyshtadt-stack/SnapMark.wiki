@@ -8,6 +8,7 @@ The tools are on [[SnapForge tools\|SnapForge-tool-buttons]], the whole-picture 
 |---|---|---|
 | **File** | New, open, save and print | Opens the File menu (below) |
 | File name and status | | The open file's name (*Untitled* for a new picture) and its save state. Point at it for the full path |
+| **Find a feature…** (search field) | Type what you want to do · Ctrl+F | Type a word such as *background* or *text*. Pick a result (or arrows and Enter): SnapForge opens that tool or tab and flashes the button. Commands such as Open, Print and Gridlines run straight away. Esc closes the list (2.15.5) |
 | Undo | Undo · Ctrl+Z | Undoes the last change. Greyed out when there is nothing to undo |
 | Redo | Redo · Ctrl+Y | Redoes what you undid |
 | **Save** | Save over the file · Ctrl+S | Saves over the open file. Greyed out when nothing changed. Not shown for captures, which save by themselves |

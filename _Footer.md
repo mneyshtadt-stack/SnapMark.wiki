@@ -1,0 +1,1 @@
+[SnapMark](https://github.com/mneyshtadt-stack/SnapMark) · free and open source (MIT) · [Website](https://mneyshtadt-stack.github.io/SnapMark/) · [Report a problem](https://github.com/mneyshtadt-stack/SnapMark/issues/new/choose)

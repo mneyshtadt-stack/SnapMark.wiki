@@ -29,7 +29,7 @@ Every capture is always copied to the clipboard.
 
 ## Floating widget
 
-- Style: **Button bar** (default), **Round button** or **Auto-hide bar** (slides out when you point at the screen edge).
+- Style: **Button bar** (default), **Round button** or **Auto-hide bar** (a thin tab at the top edge of the screen; rest the pointer on it to open).
 - Drag it anywhere; it always stays on screen. **Reset widget position** brings it back.
 - Drag its buttons to reorder them; the first is the default.
 - Turn it off with the **Floating widget** switch in the tray menu, or Hide widget in its own menu, if you only use hotkeys.

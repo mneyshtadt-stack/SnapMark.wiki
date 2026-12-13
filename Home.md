@@ -15,6 +15,7 @@
 | [[SnapForge editor\|SnapForge-editor]] | Every tool, the Image tab, objects, AI background removal, saving |
 | [[Keyboard shortcuts\|Keyboard-shortcuts]] | All keys on the capture screen and in SnapForge |
 | [[Settings\|Settings]] | Hotkeys, what happens after a capture, widget, start with Windows |
+| [[Button reference\|Button-reference]] | Every button, menu item and setting, window by window |
 | [[Troubleshooting\|Troubleshooting]] | Common problems and how to fix them |
 | [[Privacy\|Privacy]] | What stays on your PC and when SnapMark uses the network |
 | [[Build from source\|Build-from-source]] | Run, test and package SnapMark yourself |

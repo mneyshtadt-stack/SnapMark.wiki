@@ -4,7 +4,7 @@
 
 | How | What it does |
 |---|---|
-| **PrintScreen** | Capture & edit: pick an area or a window, then it opens in SnapForge (or what you chose in [[Settings]]) |
+| **PrintScreen** | Capture & edit: pick an area or a window, then it opens in SnapForge |
 | **Ctrl+PrintScreen** | Capture & copy: pick an area or a window, copy it to the clipboard |
 | **Shift+PrintScreen** | Full screen |
 | Tray icon, left click | Capture |
@@ -45,7 +45,7 @@ Every capture is:
 - **copied** to the clipboard, ready to paste, and
 - **saved** to `Pictures\SnapMark` with a readable name, such as `SnapMark 2026-12-07 16.02.56 – Chrome.png` (turn saving off or pick PNG or JPG in [[Settings]]).
 
-What happens next depends on the hotkey and **Settings › Capture › After each capture**:
+Capture & edit always opens SnapForge. For every other capture, **Settings › Capture › After each capture** decides:
 
 - **Thumbnail** (default for Capture & copy): a preview in the corner for 6 seconds. Drag it into a chat, mail or document, or use Edit, Copy, Pin or Show in folder.
 - **Open SnapForge**: edit it straight away.

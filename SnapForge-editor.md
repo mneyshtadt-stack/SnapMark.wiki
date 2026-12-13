@@ -8,7 +8,7 @@ SnapForge is SnapMark's image editor. It opens your captures, and it opens **any
 
 ## The window
 
-- **Tool rail** (left): the tools, grouped. Drag a tool up or down to reorder it. On a small window the rail folds the rarely used tools into a menu.
+- **Tool rail** (left): the tools, grouped. Drag a tool up or down to reorder it. It shows icons with names, icons only, or two columns, depending on the window height.
 - **Canvas** (middle): the picture. Ctrl+wheel or Ctrl+plus/minus zooms.
 - **Right panel** with two tabs: **Tool** shows the current tool's settings and quick styles, **Image** has the whole-picture commands.
 - **Bottom bar**: recent captures (hide or show), zoom and the image size in pixels.

@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[[Find a feature|Find-a-feature]]** 🔍
+
 **Using SnapMark**
 - [[Install and update|Install-and-update]]
 - [[Capturing]]

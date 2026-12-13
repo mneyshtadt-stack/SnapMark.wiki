@@ -1,4 +1,4 @@
-Every button, menu item, switch and slider in SnapMark, and what it does. The names here are the names in the app: point at a button to see the same name in its tooltip.
+Every button, menu item, switch and slider in SnapMark, and what it does. To find a feature by what you want to do, see [[Find a feature|Find-a-feature]]. The names here are the names in the app: point at a button to see the same name in its tooltip.
 
 | Page | Covers |
 |---|---|

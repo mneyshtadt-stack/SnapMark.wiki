@@ -6,6 +6,8 @@
 
 **[Download the latest version](https://github.com/mneyshtadt-stack/SnapMark/releases/latest)** · [Website](https://mneyshtadt-stack.github.io/SnapMark/) · [Release notes](https://github.com/mneyshtadt-stack/SnapMark/releases) · [Report a problem](https://github.com/mneyshtadt-stack/SnapMark/issues/new/choose)
 
+**Looking for something?** [[Find a feature|Find-a-feature]] lists everything SnapMark can do and exactly where to click.
+
 ## Pages
 
 | Page | What it covers |

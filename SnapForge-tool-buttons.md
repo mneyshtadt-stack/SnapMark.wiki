@@ -1,3 +1,5 @@
+Looking for a feature by name? See [[Find a feature|Find-a-feature]].
+
 The **Tool** tab in the right panel shows the current tool's name, a one-line tip, its quick styles and its settings. When marks are selected, the same controls change those marks instead, and the heading says *Selected: Arrow* or *3 objects selected*.
 
 Every setting is remembered for next time.

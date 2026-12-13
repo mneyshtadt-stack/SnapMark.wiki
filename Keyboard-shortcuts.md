@@ -37,6 +37,7 @@
 
 | Key | Action |
 |---|---|
+| F1 | Help for the current tool (opens this wiki) |
 | Ctrl+N | New blank picture |
 | Ctrl+O | Open a picture |
 | Ctrl+S | Save |

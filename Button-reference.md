@@ -12,4 +12,6 @@ Every button, menu item, switch and slider in SnapMark, and what it does. The na
 
 Missing a button, or a description that doesn't match your version? [Open an issue](https://github.com/mneyshtadt-stack/SnapMark/issues/new?labels=documentation) with the button's name and your version (Settings › About).
 
-_Written for SnapMark 2.15.3._
+In SnapForge, the **?** button at the right of the top bar (or F1) opens these pages at the tool you are using.
+
+_Written for SnapMark 2.15.4._

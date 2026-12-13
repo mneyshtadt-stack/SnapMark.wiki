@@ -15,6 +15,7 @@ The tools are on [[SnapForge tools\|SnapForge-tool-buttons]], the whole-picture 
 | Pin | Pin to screen – keeps the picture above other windows | Pins the picture as it looks now, marks included |
 | **Drag** | Drag the picture into a chat, mail or folder | Drag this handle into another app to drop the finished picture there |
 | **Copy image** | Copy image · Ctrl+C | Copies the finished picture to the clipboard |
+| **?** | Help: the … tool, every button explained (opens the SnapMark wiki) · F1 | Opens this wiki at the current tool's section, or at the Image tab page when that tab is open (2.15.4) |
 
 ## File menu
 

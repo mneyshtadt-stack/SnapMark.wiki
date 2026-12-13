@@ -1,5 +1,3 @@
-# Build from source
-
 Requires Windows and Node.js 20 or newer. The hotkey helper is compiled with the C# compiler that ships with Windows, so no Visual Studio is needed.
 
 ```powershell

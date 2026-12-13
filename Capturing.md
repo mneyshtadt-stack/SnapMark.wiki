@@ -1,5 +1,3 @@
-# Capturing
-
 ## Ways to start a capture
 
 | How | What it does |

@@ -1,5 +1,3 @@
-# Keyboard shortcuts
-
 ## Anywhere (change them in Settings › Hotkeys)
 
 | Key | Action |

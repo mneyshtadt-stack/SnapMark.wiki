@@ -9,13 +9,13 @@
 
 **Button reference**
 - [[Overview|Button-reference]]
-- [[Capture screen|Reference-Capture-screen]]
-- [[Widget and tray menu|Reference-Widget-and-tray-menu]]
-- [[Thumbnail and pin|Reference-Thumbnail-and-pin]]
-- [[SnapForge window|Reference-SnapForge-window]]
-- [[SnapForge tools|Reference-SnapForge-tools]]
-- [[SnapForge Image tab|Reference-SnapForge-Image-tab]]
-- [[Settings window|Reference-Settings-window]]
+- [[Capture screen|Capture-screen-buttons]]
+- [[Widget and tray menu|Widget-and-tray-menu-buttons]]
+- [[Thumbnail and pin|Thumbnail-and-pin-buttons]]
+- [[SnapForge window|SnapForge-window-buttons]]
+- [[SnapForge tools|SnapForge-tool-buttons]]
+- [[SnapForge Image tab|SnapForge-Image-tab-buttons]]
+- [[Settings window|Settings-window-buttons]]
 
 **Help**
 - [[Troubleshooting]]

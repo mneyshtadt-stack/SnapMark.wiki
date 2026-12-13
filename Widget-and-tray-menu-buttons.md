@@ -1,5 +1,3 @@
-# Widget and tray menu
-
 ## Floating widget
 
 A small control that stays on top of other windows and always on screen. Choose its style in **Settings › Floating widget**.
@@ -53,7 +51,7 @@ A thin tab at the top edge of the screen. Rest the pointer on it and the button 
 | **Capture & edit** | Same as the widget button. Shows its hotkey |
 | **Capture & copy** | Same as the widget button. Shows its hotkey |
 | **Full screen** | Captures the whole screen. Shows its hotkey |
-| **Scrolling capture** | Opens the capture screen in scrolling mode, see [[Capture screen\|Reference-Capture-screen#scrolling-capture]] |
+| **Scrolling capture** | Opens the capture screen in scrolling mode, see [[Capture screen\|Capture-screen-buttons#scrolling-capture]] |
 | **Capture in 5 seconds** | Waits 5 seconds, then opens the capture screen. The tray icon's tooltip counts down |
 | **Recent captures** | Thumbnails of your newest captures. Click one to open it in SnapForge |
 | **Open SnapForge** | Opens SnapForge with your last capture, or a blank picture if there is none |

@@ -1,5 +1,3 @@
-# Privacy
-
 SnapMark works offline. There is no account, no ads and no tracking.
 
 - **Captures stay on your PC.** They are saved to `Pictures\SnapMark` and copied to your clipboard, nothing else.

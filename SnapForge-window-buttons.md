@@ -1,8 +1,6 @@
-# SnapForge window
-
 <p align="center"><img src="https://raw.githubusercontent.com/mneyshtadt-stack/SnapMark/main/docs/snapforge-editor.png" width="820" alt="SnapForge: top bar, tool rail on the left, zoom bar under the picture, right panel"></p>
 
-The tools are on [[SnapForge tools\|Reference-SnapForge-tools]], the whole-picture commands on [[SnapForge Image tab\|Reference-SnapForge-Image-tab]].
+The tools are on [[SnapForge tools\|SnapForge-tool-buttons]], the whole-picture commands on [[SnapForge Image tab\|SnapForge-Image-tab-buttons]].
 
 ## Top bar
 

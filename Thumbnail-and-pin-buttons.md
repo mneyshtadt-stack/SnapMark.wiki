@@ -1,5 +1,3 @@
-# Thumbnail and pin
-
 ## Thumbnail
 
 After a capture (when **Settings › Capture › After each capture** is *Show thumbnail*), a preview appears in the corner of the screen. It closes by itself after 6 seconds, but stays as long as the pointer is on it. Point at it to show its buttons.

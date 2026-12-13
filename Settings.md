@@ -1,5 +1,3 @@
-# Settings
-
 Open **Settings** from the tray menu, the widget or SnapForge's File menu. Changes apply right away; **Restore defaults** puts everything back.
 
 ## General

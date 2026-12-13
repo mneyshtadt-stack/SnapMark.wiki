@@ -1,5 +1,3 @@
-# Capture screen
-
 The capture screen appears when you press a capture hotkey or choose a capture in the widget or tray menu. The screen freezes, so menus and hover effects stay put while you select.
 
 It has no buttons, only a crosshair and a short hint line. Everything is done with the mouse and keys.

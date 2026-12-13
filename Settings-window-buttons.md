@@ -1,5 +1,3 @@
-# Settings window
-
 Open it from the tray menu (**Settings…**), the widget, or SnapForge's **File › Settings…**. *Changes apply right away*: there is no Save button.
 
 ## Hotkeys
@@ -36,7 +34,7 @@ Open it from the tray menu (**Settings…**), the widget, or SnapForge's **File 
 | **Auto-hide bar** | *A thin tab at the top edge. Rest the pointer on it to open.* |
 | **Reset widget position** | Moves the widget back to its starting place, for example after a monitor change |
 
-To hide the widget, use the **Floating widget** switch in the tray menu. See [[Widget and tray menu\|Reference-Widget-and-tray-menu]].
+To hide the widget, use the **Floating widget** switch in the tray menu. See [[Widget and tray menu\|Widget-and-tray-menu-buttons]].
 
 ## General
 

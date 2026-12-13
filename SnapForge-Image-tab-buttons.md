@@ -1,5 +1,3 @@
-# SnapForge Image tab
-
 The **Image** tab in the right panel changes the whole picture. *Each is one undo step.* Image changes merge your marks into the picture; Undo brings them back as marks.
 
 <p align="center"><img src="https://raw.githubusercontent.com/mneyshtadt-stack/SnapMark/main/docs/snapforge-image.png" width="820" alt="The Image tab"></p>

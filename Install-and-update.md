@@ -1,5 +1,3 @@
-# Install and update
-
 ## Install
 
 1. Download **`SnapMark-Setup-<version>.exe`** from the [latest release](https://github.com/mneyshtadt-stack/SnapMark/releases/latest).

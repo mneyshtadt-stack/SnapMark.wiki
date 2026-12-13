@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ### Windows says "Windows protected your PC" when I install
 
 The installer is not code-signed yet. Click **More info › Run anyway**. See [[Install and update|Install-and-update]].

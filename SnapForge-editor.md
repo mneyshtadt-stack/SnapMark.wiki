@@ -1,6 +1,6 @@
 SnapForge is SnapMark's image editor. It opens your captures, and it opens **any picture on your PC** (PNG, JPG, BMP, GIF, WebP), so you can use it as an everyday editor.
 
-**Open it** from its Start menu entry, desktop shortcut or tray icon, the widget's SnapForge button, the SnapMark tray menu, or by capturing with PrintScreen. Open a file with **File › Open** (Ctrl+O) or drag it onto the window. **File › New** (Ctrl+N) starts a blank canvas.
+**Open it** from its Start menu entry, desktop shortcut or tray icon, the widget's SnapForge button, the SnapMark tray menu, or by capturing with PrintScreen. Open a file with **File › Open** (Ctrl+O), drag it onto the window, or right-click it in File Explorer › **Open with › SnapForge**. It opens PNG, JPG, BMP, GIF, TIFF, ICO, WebP and PDF files. **File › New** (Ctrl+N) starts a blank canvas.
 
 <p align="center"><img src="https://raw.githubusercontent.com/mneyshtadt-stack/SnapMark/main/docs/snapforge-editor.png" width="820" alt="SnapForge: tool rail on the left, picture in the middle, tool settings on the right"></p>
 
@@ -80,6 +80,7 @@ Transparent parts show as a checkerboard. Save as **PNG** or **WebP** to keep th
 
 - **Captures** save themselves: your edits are kept and stay editable when you reopen the capture.
 - **Other pictures**: **Ctrl+S** saves over the file, **Ctrl+Shift+S** saves as PNG, JPG, WebP or `.snapforge`.
+- A **PDF** opens with its pages one under another. **Save as › PDF** writes *name (marked up).pdf* with the same pages and page sizes; the pages are pictures, so their text can't be selected. Long PDFs open their first pages (about 14 A4 pages).
 - A **`.snapforge` project** keeps every mark editable. Reopen it with File › Open, the recent strip or the tray menu.
 - **Ctrl+C** copies the finished picture (or the selected marks), **Ctrl+P** prints, and the picture's right-click menu can set it as your desktop background.
 - Closing with unsaved changes asks Save, Don't save or Cancel.

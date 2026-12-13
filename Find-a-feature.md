@@ -38,6 +38,8 @@ Details: [[Capture screen buttons|Capture-screen-buttons]]
 |---|---|---|
 | Open SnapForge | Start menu › **SnapForge**, the SnapForge desktop shortcut, the SnapForge tray icon, or tray menu › **Open SnapForge** | |
 | Edit any picture on my PC | SnapForge › **File › Open…**, or drag the file onto SnapForge, or tray menu › **Open image in SnapForge…** | Ctrl+O |
+| Open a picture from File Explorer | Right-click the file › **Open with › SnapForge** | |
+| Mark up a PDF | SnapForge › **File › Open…** › your PDF, or drag it in, or File Explorer › **Open with › SnapForge**. Its pages show one under another | Ctrl+O |
 | Start a blank picture | SnapForge › **File › New** | Ctrl+N |
 | Open my last capture | Widget › **Last capture**, or tray menu › **Open SnapForge** | |
 | Open an older capture | SnapForge › the recent captures strip at the bottom, or tray menu › **Recent captures** | |
@@ -166,6 +168,7 @@ Details: [[SnapForge Image tab buttons|SnapForge-Image-tab-buttons]]
 | Drop it into a chat or email | Top bar › drag the **Drag** handle into the other app. After a capture you can also drag the corner thumbnail | |
 | Save | Top bar › **Save** (captures save by themselves) | Ctrl+S |
 | Save as PNG, JPG or WebP | Top bar › **Save as…** | Ctrl+Shift+S |
+| Save a marked-up PDF | **Save as…** › PDF (a PDF you opened saves as *name (marked up).pdf* with the same pages) | Ctrl+Shift+S |
 | Keep it editable later | **Save as…** › `.snapforge` | Ctrl+Shift+S |
 | Keep a transparent background | **Save as…** › PNG or WebP (JPG turns it white) | |
 | Print | **File › Print…** | Ctrl+P |
@@ -183,6 +186,7 @@ Details: [[Thumbnail and pin buttons|Thumbnail-and-pin-buttons]]
 | I want to… | Where | Key |
 |---|---|---|
 | Open a recent capture | SnapForge › click it in the strip at the bottom | |
+| Step to the next or previous capture | Click a capture in the strip, then the arrow keys (Home / End for the first / last) | ← → |
 | Open it in a second window | Strip › right-click › **Open in new window** | Ctrl+O |
 | Copy it without opening | Strip › right-click › **Copy image** | Ctrl+C |
 | Delete captures | Strip › right-click › **Delete** (Ctrl+click to pick several first). They go to the Recycle Bin | Del |
@@ -218,4 +222,4 @@ Details: [[Settings window buttons|Settings-window-buttons]]
 
 Can't find something? It may not exist yet: the [feature reference](https://github.com/mneyshtadt-stack/SnapMark/blob/main/docs/SnapMark_Feature_Reference.txt) lists what is available, partly available and planned. Or [suggest it](https://github.com/mneyshtadt-stack/SnapMark/issues/new?labels=enhancement).
 
-_Written for SnapMark 2.15.5._
+_Written for SnapMark 2.15.8._

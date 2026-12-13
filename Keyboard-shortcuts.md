@@ -56,6 +56,7 @@
 | Ctrl+G | Gridlines on or off |
 | Ctrl+wheel, Ctrl+plus / minus | Zoom |
 | Shift+Enter | New line in text and callouts |
+| ← → Home End (in the recent strip) | Step through the recent captures |
 
 ## Pinned picture
 

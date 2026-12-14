@@ -57,9 +57,11 @@ The rail adapts to the window height: tall windows show icons with names, shorte
 |---|---|---|
 | Recent captures | Show / Hide recent captures | Shows or hides the strip of recent captures at the bottom |
 | − | Zoom out · Ctrl+− | Zooms out a step |
-| **100%** (the zoom level) | Zoom presets · Ctrl+1 actual size | Opens a list: 25%, 50%, 75%, 100%, 150%, 200%, 300%, 400% and **Fit** |
+| **100%** (the zoom level) | Zoom presets · Ctrl+1 actual size | Opens a list: 25% to 400%, then **Fit width**, **Fit page** (PDFs), **Actual size** and **Fit** (**Whole document** for a PDF) |
 | + | Zoom in · Ctrl+= | Zooms in a step |
 | **Fit** | Fit to window · Ctrl+0 | Fits the whole picture in the window |
+| **Fit width** (PDFs) | Fit the page width | Shown instead of Fit for a PDF: the pages fill the window's width |
+| ‹ **Page 2 of 4** › (PDFs) | Previous page · Page Up / Next page · Page Down | Shows the page in view and goes to the previous or next page |
 | Gridlines | Show / Hide gridlines · Ctrl+G | Shows a grid over the picture to line things up. It is never saved |
 | Size | | The picture's size in pixels |
 

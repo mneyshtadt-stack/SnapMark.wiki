@@ -31,6 +31,14 @@ Every setting is remembered for next time.
 | Round handle above it | Rotates it (*Rotate (Shift: 15° steps)*) |
 | Double-click text or a callout | Edits the text |
 
+### Pan (Space)
+*Drag to move around the picture. Hold Space to pan with any tool.*
+
+| Action | What it does |
+|---|---|
+| Drag on the picture | Moves the view, like a hand in a PDF reader. Nothing is drawn |
+| Hold Space and drag (any tool) | Pans for as long as Space is held, then you are back in your tool |
+
 With a mark selected, the panel adds:
 
 | Control | What it does |

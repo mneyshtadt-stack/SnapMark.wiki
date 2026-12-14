@@ -56,6 +56,8 @@
 | Ctrl+G | Gridlines on or off |
 | Ctrl+wheel, Ctrl+plus / minus | Zoom |
 | Shift+Enter | New line in text and callouts |
+| Space (hold) | Pan: drag to move around |
+| Page Up / Page Down | Previous / next page of a PDF |
 | ← → Home End (in the recent strip) | Step through the recent captures |
 
 ## Pinned picture

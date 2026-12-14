@@ -156,6 +156,10 @@ Details: [[SnapForge Image tab buttons|SnapForge-Image-tab-buttons]]
 | Zoom in or out | Zoom bar › **+** / **−**, or Ctrl+mouse wheel | Ctrl+= / Ctrl+− |
 | Fit the picture to the window | Zoom bar › **Fit** | Ctrl+0 |
 | Actual size (100%) | Zoom bar › the % button › **100%** | Ctrl+1 |
+| Fit a PDF's page width | Zoom bar › **Fit width** (or the % button › **Fit width**) | |
+| See a whole PDF page | Zoom bar › the % button › **Fit page** | |
+| Go to the next or previous PDF page | Zoom bar › **‹** / **›** next to *Page 2 of 4* | Page Down / Page Up |
+| Move around a big picture or PDF | Tool rail › **Pan** (the hand), or hold Space and drag | Space |
 | Hide the recent captures strip | Zoom bar › **Recent captures** button | |
 | Search for a feature inside SnapForge | Top bar › **Find a feature…** field | Ctrl+F |
 | Get help for the tool I'm using | Top bar › **?** | F1 |
@@ -222,4 +226,4 @@ Details: [[Settings window buttons|Settings-window-buttons]]
 
 Can't find something? It may not exist yet: the [feature reference](https://github.com/mneyshtadt-stack/SnapMark/blob/main/docs/SnapMark_Feature_Reference.txt) lists what is available, partly available and planned. Or [suggest it](https://github.com/mneyshtadt-stack/SnapMark/issues/new?labels=enhancement).
 
-_Written for SnapMark 2.15.8._
+_Written for SnapMark 2.15.10._

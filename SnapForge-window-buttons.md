@@ -77,6 +77,7 @@ Your newest captures, with the time (today), *Yesterday*, or the date under each
 | Right-click › **Open in new window** | Ctrl+O | Opens it in a second SnapForge window |
 | Right-click › **Copy image** | Ctrl+C | Copies it |
 | Right-click › **Show in folder** | Ctrl+E | Shows the file in File Explorer |
+| **X** in a capture's corner (on hover) | | Moves it (or all selected) to the Recycle Bin, after asking |
 | Right-click › **Delete** / **Delete N captures** | Del | Moves it (or all selected) to the Recycle Bin |
 | Ctrl+A in the strip | | Selects all captures |
 | Esc in the strip | | Clears the selection |

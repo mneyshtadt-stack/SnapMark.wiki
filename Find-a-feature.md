@@ -36,7 +36,7 @@ Details: [[Capture screen buttons|Capture-screen-buttons]]
 
 | I want to… | Where | Key |
 |---|---|---|
-| Open SnapForge | Start menu › **SnapForge**, the SnapForge desktop shortcut, the SnapForge tray icon, or tray menu › **Open SnapForge** | |
+| Open SnapForge | Start menu › **SnapForge**, the SnapForge desktop shortcut, or tray menu › **Open SnapForge** | |
 | Edit any picture on my PC | SnapForge › **File › Open…**, or drag the file onto SnapForge, or tray menu › **Open image in SnapForge…** | Ctrl+O |
 | Open a picture from File Explorer | Right-click the file › **Open with › SnapForge** | |
 | Mark up a PDF | SnapForge › **File › Open…** › your PDF, or drag it in, or File Explorer › **Open with › SnapForge**. Its pages show one under another | Ctrl+O |

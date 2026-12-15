@@ -65,4 +65,4 @@ A thin tab at the top edge of the screen. Rest the pointer on it and the button 
 
 The menu works with the keyboard too: arrow keys move, Enter chooses, Esc closes.
 
-SnapForge has its own tray icon as well: a left or right click opens SnapForge with your last capture.
+Since 2.15.14 SnapMark has one tray icon. To open SnapForge, use **Open SnapForge** in this menu, the widget, or SnapForge's Start menu entry or desktop shortcut.

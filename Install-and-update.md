@@ -10,7 +10,7 @@ Requires Windows 10 or 11, 64-bit.
 After installing you get:
 
 - **SnapMark** in the Start menu and the tray (the capture app).
-- **SnapForge** with its own Start menu entry, desktop shortcut and tray icon (the editor).
+- **SnapForge** with its own Start menu entry and desktop shortcut (the editor).
 - The floating widget, a small bar at the edge of the screen with capture buttons.
 
 Tip: open Start, right-click **SnapMark** and choose **Pin to taskbar**.

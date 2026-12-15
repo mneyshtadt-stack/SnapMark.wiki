@@ -1,6 +1,6 @@
 SnapForge is SnapMark's image editor. It opens your captures, and it opens **any picture on your PC** (PNG, JPG, BMP, GIF, WebP), so you can use it as an everyday editor.
 
-**Open it** from its Start menu entry, desktop shortcut or tray icon, the widget's SnapForge button, the SnapMark tray menu, or by capturing with PrintScreen. Open a file with **File › Open** (Ctrl+O), drag it onto the window, or right-click it in File Explorer › **Open with › SnapForge**. It opens PNG, JPG, BMP, GIF, TIFF, ICO, WebP and PDF files. **File › New** (Ctrl+N) starts a blank canvas.
+**Open it** from its Start menu entry or desktop shortcut, the widget's SnapForge button, the SnapMark tray menu, or by capturing with PrintScreen. Open a file with **File › Open** (Ctrl+O), drag it onto the window, or right-click it in File Explorer › **Open with › SnapForge**. It opens PNG, JPG, BMP, GIF, TIFF, ICO, WebP and PDF files. **File › New** (Ctrl+N) starts a blank canvas.
 
 <p align="center"><img src="https://raw.githubusercontent.com/mneyshtadt-stack/SnapMark/main/docs/snapforge-editor.png" width="820" alt="SnapForge: tool rail on the left, picture in the middle, tool settings on the right"></p>
 

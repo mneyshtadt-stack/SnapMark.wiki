@@ -190,6 +190,7 @@ Details: [[Thumbnail and pin buttons|Thumbnail-and-pin-buttons]]
 | I want to… | Where | Key |
 |---|---|---|
 | Open a recent capture | SnapForge › click it in the strip at the bottom | |
+| See the other pictures of a folder | Open one of them in SnapForge (Explorer › right-click › **Open with › SnapForge**): the strip shows that folder's PNG and JPG pictures | |
 | Step to the next or previous capture | Click a capture in the strip, then the arrow keys (Home / End for the first / last) | ← → |
 | Open it in a second window | Strip › right-click › **Open in new window** | Ctrl+O |
 | Copy it without opening | Strip › right-click › **Copy image** | Ctrl+C |

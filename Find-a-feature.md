@@ -126,8 +126,8 @@ Details: [[SnapForge Image tab buttons|SnapForge-Image-tab-buttons]]
 
 | I want to… | Where | Key |
 |---|---|---|
-| Pick a colour from the picture | Tool rail › **Color picker**, click the pixel (the magnifier shows the exact one) | I |
-| Get a colour's code (#RRGGBB) | Color picker: the code is copied when you click, and shown in the magnifier | I |
+| Pick a colour from the picture | Tool tab › any colour palette › eyedropper (after the swatches), then click the pixel (the magnifier shows the exact one) | I |
+| Get a colour's code (#RRGGBB) | Eyedropper: the code is copied when you click, and shown in the magnifier | I |
 | Use any colour | Tool tab › rainbow circle (**Custom color**) | |
 | Measure a distance in pixels | Tool rail › **Measure**, drag (Shift keeps it straight) | U |
 | See the picture's size | Zoom bar under the picture, right end | |
@@ -175,7 +175,8 @@ Details: [[SnapForge Image tab buttons|SnapForge-Image-tab-buttons]]
 | Save a marked-up PDF | **Save as…** › PDF (a PDF you opened saves as *name (marked up).pdf* with the same pages) | Ctrl+Shift+S |
 | Keep it editable later | **Save as…** › `.snapforge` | Ctrl+Shift+S |
 | Keep a transparent background | **Save as…** › PNG or WebP (JPG turns it white) | |
-| Print | **File › Print…** | Ctrl+P |
+| Print | **File › Print…**: a preview with paper, orientation, fit or scale and margins | Ctrl+P |
+| Print several copies on one page | **File › Print…** › Copies on the page (2, 4, 6, 9, 12, or across × down) | Ctrl+P |
 | Keep a picture on top of other windows | Top bar › **Pin to screen**, or the thumbnail › **Pin to screen** | |
 | Set it as my desktop wallpaper | Right-click the picture › **Set as desktop background** | |
 | Show the file in File Explorer | Thumbnail › **Show in folder**, or recent strip › right-click › **Show in folder** | |
@@ -190,6 +191,7 @@ Details: [[Thumbnail and pin buttons|Thumbnail-and-pin-buttons]]
 | I want to… | Where | Key |
 |---|---|---|
 | Open a recent capture | SnapForge › click it in the strip at the bottom | |
+| Browse a folder's pictures | File Explorer › right-click a picture › **Open with › SnapForge**: view mode, ← → step through the folder; double-click to edit | ← → |
 | See the other pictures of a folder | Open one of them in SnapForge (Explorer › right-click › **Open with › SnapForge**): the strip shows that folder's PNG and JPG pictures | |
 | Step to the next or previous capture | Click a capture in the strip, then the arrow keys (Home / End for the first / last) | ← → |
 | Open it in a second window | Strip › right-click › **Open in new window** | Ctrl+O |

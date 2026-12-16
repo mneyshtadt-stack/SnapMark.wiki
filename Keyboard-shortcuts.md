@@ -28,7 +28,7 @@
 | T | Text | M | Magnify |
 | C | Callout | L | Spotlight |
 | R | Shape | X | Crop |
-| K | Stamp | I | Color picker |
+| K | Stamp | I | Eyedropper (pick a colour) |
 | S | Step | U | Measure |
 | P | Pen | G | Grab text |
 | F | Fill | E | Eraser |

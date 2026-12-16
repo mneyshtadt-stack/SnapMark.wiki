@@ -2,6 +2,8 @@ SnapForge is SnapMark's image editor. It opens your captures, and it opens **any
 
 **Open it** from its Start menu entry or desktop shortcut, the widget's SnapForge button, the SnapMark tray menu, or by capturing with PrintScreen. Open a file with **File › Open** (Ctrl+O), drag it onto the window, or right-click it in File Explorer › **Open with › SnapForge**. It opens PNG, JPG, BMP, GIF, TIFF, ICO, WebP and PDF files. **File › New** (Ctrl+N) starts a blank canvas.
 
+**View mode (2.15.16).** A picture opened from File Explorer (**Open with › SnapForge**, or a double-click when SnapForge is your picture app) opens for viewing: the picture alone, arrows (or ← →) to step through the pictures of its folder, and the folder along the bottom. Double-click the picture, press Enter or click **Edit** to mark it up. To pick a colour from the picture, use the eyedropper at the end of any colour palette (**I**).
+
 <p align="center"><img src="https://raw.githubusercontent.com/mneyshtadt-stack/SnapMark/main/docs/snapforge-editor.png" width="820" alt="SnapForge: tool rail on the left, picture in the middle, tool settings on the right"></p>
 
 ## The window
@@ -33,7 +35,6 @@ The key for each tool is in its tooltip.
 | Magnify | M | Show an enlarged copy of a detail (1.5×, 2×, 3×) |
 | Spotlight | L | Dim everything except one area |
 | Crop | X | Crop, or cut out a strip and join the two sides |
-| Color picker | I | Pick a pixel's colour, with a zoomed loupe for the exact pixel |
 | Measure | U | Distance and width × height in pixels (Shift keeps it straight) |
 | Grab text | G | Copy the text in an area (Windows' built-in OCR) |
 
@@ -82,5 +83,5 @@ Transparent parts show as a checkerboard. Save as **PNG** or **WebP** to keep th
 - **Other pictures**: **Ctrl+S** saves over the file, **Ctrl+Shift+S** saves as PNG, JPG, WebP or `.snapforge`.
 - A **PDF** opens with its pages one under another. **Save as › PDF** writes *name (marked up).pdf* with the same pages and page sizes; the pages are pictures, so their text can't be selected. Long PDFs open their first pages (about 14 A4 pages).
 - A **`.snapforge` project** keeps every mark editable. Reopen it with File › Open, the recent strip or the tray menu.
-- **Ctrl+C** copies the finished picture (or the selected marks), **Ctrl+P** prints, and the picture's right-click menu can set it as your desktop background.
+- **Ctrl+C** copies the finished picture (or the selected marks), **Ctrl+P** opens the print preview (paper, orientation, fit or scale, margins, several copies on one page), and the picture's right-click menu can set it as your desktop background.
 - Closing with unsaved changes asks Save, Don't save or Cancel.

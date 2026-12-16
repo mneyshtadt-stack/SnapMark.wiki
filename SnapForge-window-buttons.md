@@ -26,7 +26,7 @@ The tools are on [[SnapForge tools\|SnapForge-tool-buttons]], the whole-picture 
 | **Open…** | Ctrl+O | Opens a PNG, JPG, BMP, GIF, WebP or `.snapforge` file. You can also drag a file onto the window |
 | **Save** | Ctrl+S | Saves over the open file (greyed out when nothing changed) |
 | **Save as…** | Ctrl+Shift+S | Saves as PNG, JPG, WebP or `.snapforge` |
-| **Print…** | Ctrl+P | Prints the picture |
+| **Print…** | Ctrl+P | Opens the print preview: paper, orientation, fit or scale, margins, copies on one page; then Print… |
 | **Open captures folder** | | Opens `Pictures\SnapMark` |
 | **Settings…** | | Opens SnapMark's Settings |
 
@@ -96,7 +96,7 @@ Open a picture from another folder (for example **Open with › SnapForge** in D
 | **Select all** | Ctrl+A | Selects every mark and the picture |
 | **Save** | Ctrl+S | Saves |
 | **Save as…** | Ctrl+Shift+S | Saves a copy |
-| **Print…** | Ctrl+P | Prints |
+| **Print…** | Ctrl+P | Opens the print preview |
 | **Pin to screen** | | Pins the picture |
 | **Set as desktop background** | | Makes the picture your Windows wallpaper |
 | **Grab text from image** | | Reads all text in the picture (OCR) and copies it |

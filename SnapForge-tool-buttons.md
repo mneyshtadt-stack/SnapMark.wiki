@@ -157,10 +157,10 @@ With Pixelate or Blur the panel warns that large text can sometimes be read back
 
 The text is copied to the clipboard and shown in a **Grabbed text** box at the top of the panel, where you can edit it. **Copy text** copies it again; × closes the box.
 
-### Color picker (I)
-*Click a pixel to copy its colour and use it for drawing.*
+### Eyedropper (I) – in every colour palette
+*Pick a colour from the picture for the tool you're using.* (Since 2.15.16 it is a button, not a separate tool.)
 
-A magnifier follows the pointer, showing 11 × 11 pixels with the one you'll pick outlined, its colour code (#RRGGBB) and its position. The panel shows **Current colour**.
+Every colour palette in the panel (Color, Fill, Outline, Text color, Border color) ends with an eyedropper button after the rainbow swatch. Click it (or press **I** for the main colour), then click a pixel: that palette's colour changes, for the current tool or the selected object, and you stay in your tool. A magnifier follows the pointer, showing 11 × 11 pixels with the one you'll pick outlined, its colour code (#RRGGBB) and its position. The code is also copied. **Esc** cancels.
 
 ### Measure (U)
 *Drag to measure a distance in pixels. Nothing is drawn on the picture.*

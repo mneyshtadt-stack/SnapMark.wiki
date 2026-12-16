@@ -69,7 +69,7 @@ The rail adapts to the window height: tall windows show icons with names, shorte
 
 Your newest captures, with the time (today), *Yesterday*, or the date under each.
 
-Open a picture from another folder (for example **Open with › SnapForge** in Downloads, **File › Open**, or a dropped file) and the strip shows that folder's newest PNG and JPG pictures instead, with the folder's name at the left (2.15.15). The next capture switches it back to your captures.
+Open a picture from another folder (for example **Open with › SnapForge** in Downloads, **File › Open**, or a dropped file) and the strip shows all that folder's PNG and JPG pictures instead, in name order as File Explorer lists them, with the folder's name at the left (2.15.15; all of them in name order since 2.15.17). Their thumbnails fill in after the picture shows. The next capture switches it back to your captures.
 
 | Action | Key | What it does |
 |---|---|---|

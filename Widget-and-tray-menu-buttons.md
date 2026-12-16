@@ -60,7 +60,7 @@ A thin tab at the top edge of the screen. Rest the pointer on it and the button 
 | **Settings…** | Opens Settings |
 | **Floating widget** (switch) | Shows or hides the widget |
 | **Pause hotkeys** (switch) | Turns SnapMark's hotkeys off so another app can use PrintScreen. Turn it off again to get them back |
-| **Update now** / **Check for updates** | Shows Update now when a new version is ready, otherwise checks GitHub for one |
+| **Update now** / **Check for updates** | Shows Update now when a new version is ready, otherwise checks GitHub for one. When SnapMark has found a newer version (it checks when it starts), the top of the menu says “Version … is available” |
 | **Quit SnapMark** | Closes SnapMark, including its tray icon and widget |
 
 The menu works with the keyboard too: arrow keys move, Enter chooses, Esc closes.

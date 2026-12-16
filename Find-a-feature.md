@@ -147,7 +147,7 @@ Details: [[SnapForge Image tab buttons|SnapForge-Image-tab-buttons]]
 | Put it in front or behind | Select › Tool tab › **Front** / **Up** / **Down** / **Back** | Ctrl+] / Ctrl+[ |
 | Undo a rotation | Select › Tool tab › **Straighten** | |
 | Undo or redo | Top bar › Undo / Redo | Ctrl+Z / Ctrl+Y |
-| Reorder the tools in the rail | Drag a tool up or down. Right-click the rail › **Reset toolbar order** to undo | |
+| Reorder the tools in the rail | Drag a tool up or down; SnapForge starts with the first (top-left) tool. Right-click the rail › **Reset toolbar order** to undo | |
 
 ## View and zoom
 

@@ -17,6 +17,8 @@ Tooltips also show each button's hotkey.
 
 **Reorder:** drag a capture button onto another to move it to that place. The first (leftmost) button is the default, the one a click on the round button runs. The order is remembered.
 
+**Position:** drag the widget anywhere; it comes back to that spot after a restart, also when a monitor connects only after you sign in (until then it waits at the nearest edge). Settings › **Reset widget position** puts it back at the default spot.
+
 ### Button bar (default style)
 
 Every capture button in one row, plus Settings and Hide widget. Drag the bar to move it.

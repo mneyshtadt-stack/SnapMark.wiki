@@ -49,8 +49,8 @@
 | Ctrl+V | Paste marks, or a picture from another app |
 | Ctrl+D | Duplicate |
 | Ctrl+X | Cut the selected marks |
-| Ctrl+A | Select all marks |
-| Delete | Delete the selected marks |
+| Ctrl+A | Select the whole picture and all marks |
+| Delete | Delete the selected marks; after Ctrl+A, delete the picture (asks first, goes to the Recycle Bin) |
 | Arrow keys | Nudge the selected marks |
 | Ctrl+[ / Ctrl+] | Send back / bring forward |
 | Ctrl+G | Gridlines on or off |

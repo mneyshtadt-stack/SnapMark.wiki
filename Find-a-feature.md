@@ -196,7 +196,7 @@ Details: [[Thumbnail and pin buttons|Thumbnail-and-pin-buttons]]
 | Step to the next or previous capture | Click a capture in the strip, then the arrow keys (Home / End for the first / last) | ← → |
 | Open it in a second window | Strip › right-click › **Open in new window** | Ctrl+O |
 | Copy it without opening | Strip › right-click › **Copy image** | Ctrl+C |
-| Delete the picture you are looking at | Zoom bar › bin button, or right-click the picture › **Delete**. It goes to the Recycle Bin | |
+| Delete the picture you are looking at | Zoom bar › bin button, right-click the picture › **Delete**, or Ctrl+A then Del. It goes to the Recycle Bin | Ctrl+A, Del |
 | Delete captures | Strip › hover a capture › **X** in its corner, or right-click › **Delete** (Ctrl+click to pick several first). They go to the Recycle Bin | Del |
 
 ## Widget and tray
@@ -230,4 +230,4 @@ Details: [[Settings window buttons|Settings-window-buttons]]
 
 Can't find something? It may not exist yet: the [feature reference](https://github.com/mneyshtadt-stack/SnapMark/blob/main/docs/SnapMark_Feature_Reference.txt) lists what is available, partly available and planned. Or [suggest it](https://github.com/mneyshtadt-stack/SnapMark/issues/new?labels=enhancement).
 
-_Written for SnapMark 2.15.22._
+_Written for SnapMark 2.15.24._

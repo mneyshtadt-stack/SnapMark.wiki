@@ -64,7 +64,7 @@ The rail adapts to the window height: tall windows show icons with names, shorte
 | ‹ **Page 2 of 4** › (PDFs) | Previous page · Page Up / Next page · Page Down | Shows the page in view and goes to the previous or next page |
 | Gridlines | Show / Hide gridlines · Ctrl+G | Shows a grid over the picture to line things up. It is never saved |
 | Size | | The picture's size in pixels |
-| Bin | Delete this picture | Moves the open picture to the Recycle Bin, after asking, and opens the next one. Greyed out for PDFs, projects and pictures that aren't in the strip's folder |
+| Bin | Delete this picture · Ctrl+A, Del | Moves the open picture to the Recycle Bin, after asking, and opens the next one. Greyed out for PDFs, projects and pictures that aren't in the strip's folder |
 
 ## Recent captures strip
 
